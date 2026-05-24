@@ -1,0 +1,11 @@
+body{
+    background-color: hsla(0, 0%, 41%, 0.263);
+}
+
+button{
+    background-color: yellow;
+}
+
+#list{
+    color: #e91f40;
+}

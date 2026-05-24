@@ -1,0 +1,11 @@
+body{
+    background-color: aquamarine;
+    font-style: inherit;
+    justify-content: center;
+}
+button{
+    flex-grow: inherit;
+    background-color:yellow;
+    margin:auto;
+    flex-wrap: initial;
+}
